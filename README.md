@@ -1,28 +1,33 @@
 <div align="center">
 
-# Hi, I'm Cheng 👋
+# Hi, I'm Cheng
 
-**Agent-based modeling · Traffic simulation · LLM agents · GIS**
+**Multi-Agent System · Large Language Model · Computer Vision**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yu-cheng-wang-702b092ba)
 
 </div>
 
-## 🎓 Education
+## Education
 
 **M.S. in Urban Planning** · National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present **<Admitted Rank 1st>**  
 **M.E. in Electrical Engineering (Minor)** · National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present  
 **B.S. in Urban Planning** · National Cheng Kung University (NCKU), Tainan, Taiwan · 2021 – 2025
 
-## 🧑‍💻 About Me
+## About Me
 
 - My name is Yu-Cheng Wang. You can call me Cheng.
-- Interested in **Urban Planning, Traffic Simulation, Agent-based Modeling, and GIS**
-- Currently exploring **LLM-driven agents inside traffic simulations**
-- Mainly coding in **Python and GAML**
-- Reach me on [LinkedIn](https://www.linkedin.com/in/yu-cheng-wang-702b092ba)
+- Passionate about solving real-world problems.
+- Interested in **Multi-Agent System, Large Language Model, Computer Vision.**
+- You can reach me on [LinkedIn](https://www.linkedin.com/in/yu-cheng-wang-702b092ba)
 
-## 🛠️ Tech Stack
+## Publications
+- NeurIPS'26, Workshop on SocialAgent, Long Paper, First Author, "Do LLM Agents Actually Differentiate? Auditing the Gap Between Textual and Behavioral Heterogeneity in Traffic Simulation"
+
+<Also accepted to the ACM CIKM '26 workshop on LLM Agents for Social Simulation (Oral presentation).>
+
+- ACM SIGSPATIAL'26, Demo Paper, First Author, "Event-Specific Knowledge Grounding for LLM-Driven Agent-Based Simulation of Planned Special Event Traffic" ([**LLM-core Agent-based Model**](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model))
+## Tech Stack
 
 <div align="left">
 
@@ -60,18 +65,18 @@
 
 ---
 
-## 🚀 Projects
+## Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| [**LLM-core Agent-based Model**](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model) | Backend that lets a GAMA traffic simulation ask a local LLM what each agent should do. GAMA posts the simulation state to a FastAPI endpoint; the server builds an agent profile and perception context, pulls relevant evidence with TF-IDF retrieval, and returns the model's decision to the simulation. Also converts written trip plans into OD tables (CSV) | Python · FastAPI · Ollama · GAMA |
+| [**LLM-core Agent-based Model**](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model) | | Python · FastAPI · Ollama · GAMA |
 <!--
 To add a project, copy this row above the comment and edit it:
 | [**Project Name**](https://github.com/allendd3941-cmd/repo-name) | What it does, and the result if there is one | Tech · Tech |
 -->
 
 <!--
-## 📚 Coursework
+## Coursework
 
 ### National Cheng Kung University (M.S.) · 🚧 in progress
 

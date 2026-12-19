@@ -8,9 +8,13 @@
 
 </div>
 
-## About
+## Educations
 
-I build agent-based traffic simulations in GAMA and connect them to locally hosted LLMs, so simulated travellers can decide based on who they are, what they remember and what they see around them. Most of my work sits between Python backends, prompt design and GIS data.
+M.S. in Urban Planning, National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present <Admitted Rank 1st>
+M.E. in Electrical Engineering (Minor), National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present
+B.S. in Urban Planning, National Cheng Kung University (NCKU), Tainan, Taiwan · 2021 – 2025
+
+## About
 
 ## Tech stack
 

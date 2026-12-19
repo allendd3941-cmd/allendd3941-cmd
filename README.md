@@ -1,51 +1,81 @@
 <div align="center">
 
-# Hi, I'm Cheng
+# Hi, I'm Cheng 👋
 
 **Agent-based modeling · Traffic simulation · LLM agents · GIS**
 
-<a href="https://www.linkedin.com/in/yu-cheng-wang-702b092ba"><img src="https://img.shields.io/badge/LinkedIn-Yu--Cheng%20Wang-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="https://github.com/allendd3941-cmd?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories"></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yu-cheng-wang-702b092ba)
 
 </div>
 
-## Educations
+## 🎓 Education
 
-**M.S. in Urban Planning**, National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present **<Admitted Rank 1st>**
+**M.S. in Urban Planning** · National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present **<Admitted Rank 1st>**  
+**M.E. in Electrical Engineering (Minor)** · National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present  
+**B.S. in Urban Planning** · National Cheng Kung University (NCKU), Tainan, Taiwan · 2021 – 2025
 
-**M.E. in Electrical Engineering** (Minor), National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present
+## 🧑‍💻 About Me
 
-**B.S. in Urban Planning**, National Cheng Kung University (NCKU), Tainan, Taiwan · 2021 – 2025
+- My name is Yu-Cheng Wang. You can call me Cheng.
+- Interested in **Urban Planning, Traffic Simulation, Agent-based Modeling, and GIS**
+- Currently exploring **LLM-driven agents inside traffic simulations**
+- Mainly coding in **Python and GAML**
+- Reach me on [LinkedIn](https://www.linkedin.com/in/yu-cheng-wang-702b092ba)
 
-## About
+## 🛠️ Tech Stack
 
-## Tech stack
+<div align="left">
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/GAML-4B7BEC?style=flat-square" alt="GAML">
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" title="Python"/></code>
+<img width="10"/>
+<code><img src="assets/gama.png" height="30" alt="GAML (GAMA Platform)" title="GAML (GAMA Platform)"/></code>
+<br><br>
 
-**Backend and LLM**
+**Frameworks & Libraries**
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="FastAPI" title="FastAPI"/></code>
+<img width="10"/>
+<code><img src="https://cdn.simpleicons.org/pydantic" height="30" alt="Pydantic" title="Pydantic"/></code>
+<img width="10"/>
+<code><img src="https://cdn.simpleicons.org/langchain" height="30" alt="LangChain" title="LangChain"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="30" alt="scikit-learn" title="scikit-learn"/></code>
+<br><br>
 
-**Simulation and GIS**
+**Tools & Platforms**
 
-<img src="https://img.shields.io/badge/GAMA%20Platform-2E7D32?style=flat-square" alt="GAMA Platform"> <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white" alt="QGIS">
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ollama/ollama-original.svg" height="30" alt="Ollama" title="Ollama"/></code>
+<img width="10"/>
+<code><img src="https://cdn.simpleicons.org/qgis" height="30" alt="QGIS" title="QGIS"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git"/></code>
+<img width="10"/>
+<code><img src="https://skillicons.dev/icons?i=github" height="30" alt="GitHub" title="GitHub"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="30" alt="GitHub Actions" title="GitHub Actions"/></code>
 
-**Tools**
+</div>
 
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+---
 
-## Projects
+## 🚀 Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [LLM-core-Agent-based-model](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model) | FastAPI server that lets a GAMA traffic simulation ask a local LLM for agent decisions. Each request goes through agent-profile, perception and decision stages, with TF-IDF retrieval for context. | Python, FastAPI, Ollama, GAMA |
+| Project | Description | Tech |
+|---|---|---|
+| [**LLM-core Agent-based Model**](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model) | Backend that lets a GAMA traffic simulation ask a local LLM what each agent should do. GAMA posts the simulation state to a FastAPI endpoint; the server builds an agent profile and perception context, pulls relevant evidence with TF-IDF retrieval, and returns the model's decision to the simulation. Also converts written trip plans into OD tables (CSV) | Python · FastAPI · Ollama · GAMA |
 <!--
 To add a project, copy this row above the comment and edit it:
-| [repo-name](https://github.com/allendd3941-cmd/repo-name) | One or two sentences on what it does. | Tech, Tech |
+| [**Project Name**](https://github.com/allendd3941-cmd/repo-name) | What it does, and the result if there is one | Tech · Tech |
 -->
 
-## Contact
+<!--
+## 📚 Coursework
 
-The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/yu-cheng-wang-702b092ba).
+### National Cheng Kung University (M.S.) · 🚧 in progress
+
+| Course | Topics | Repository |
+|---|---|---|
+| Course name | Topics covered | [repo-name](https://github.com/allendd3941-cmd/repo-name) |
+-->

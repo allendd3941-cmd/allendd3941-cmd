@@ -10,11 +10,11 @@
 
 ## Educations
 
-M.S. in Urban Planning, National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present <Admitted Rank 1st>
+**M.S. in Urban Planning**, National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present **<Admitted Rank 1st>**
 
-M.E. in Electrical Engineering (Minor), National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present
+**M.E. in Electrical Engineering** (Minor), National Cheng Kung University (NCKU), Tainan, Taiwan · 2025 – present
 
-B.S. in Urban Planning, National Cheng Kung University (NCKU), Tainan, Taiwan · 2021 – 2025
+**B.S. in Urban Planning**, National Cheng Kung University (NCKU), Tainan, Taiwan · 2021 – 2025
 
 ## About
 

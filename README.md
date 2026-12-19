@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Yu-Cheng Wang
+# Hi, I'm Cheng
 
 **Agent-based modeling · Traffic simulation · LLM agents · GIS**
 

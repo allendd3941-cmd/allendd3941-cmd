@@ -26,7 +26,8 @@
 
 <Also accepted to the ACM CIKM '26 workshop on LLM Agents for Social Simulation (Oral presentation).>
 
-- ACM SIGSPATIAL'26, Demo Paper, First Author, "Event-Specific Knowledge Grounding for LLM-Driven Agent-Based Simulation of Planned Special Event Traffic" ([**LLM-core Agent-based Model**](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model))
+- ACM SIGSPATIAL'26, Demo Paper, First Author, "Event-Specific Knowledge Grounding for LLM-Driven Agent-Based Simulation of Planned Special Event Traffic" ([**LLM-Driven Agent-Based Traffic Simulator**](https://github.com/allendd3941-cmd/LLM-Driven-Agent-Based-Traffic-Simulator))
+
 ## Tech Stack
 
 <div align="left">
@@ -35,25 +36,41 @@
 
 <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" title="Python"/></code>
 <img width="10"/>
-<code><img src="assets/gama.png" height="30" alt="GAML (GAMA Platform)" title="GAML (GAMA Platform)"/></code>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript"/></code>
 <br><br>
 
 **Frameworks & Libraries**
 
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="PyTorch" title="PyTorch"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" height="30" alt="Hugging Face" title="Hugging Face"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="30" alt="OpenCV" title="OpenCV"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="30" alt="scikit-learn" title="scikit-learn"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="NumPy" title="NumPy"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="30" alt="pandas" title="pandas"/></code>
+<img width="10"/>
 <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="FastAPI" title="FastAPI"/></code>
 <img width="10"/>
 <code><img src="https://cdn.simpleicons.org/pydantic" height="30" alt="Pydantic" title="Pydantic"/></code>
 <img width="10"/>
-<code><img src="https://cdn.simpleicons.org/langchain" height="30" alt="LangChain" title="LangChain"/></code>
-<img width="10"/>
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="30" alt="scikit-learn" title="scikit-learn"/></code>
+<code><img src="https://cdn.simpleicons.org/leaflet" height="30" alt="Leaflet" title="Leaflet"/></code>
 <br><br>
 
 **Tools & Platforms**
 
-<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ollama/ollama-original.svg" height="30" alt="Ollama" title="Ollama"/></code>
+<code><img src="https://cdn.simpleicons.org/vllm" height="30" alt="vLLM" title="vLLM"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" title="Docker"/></code>
 <img width="10"/>
 <code><img src="https://cdn.simpleicons.org/qgis" height="30" alt="QGIS" title="QGIS"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="30" alt="LaTeX" title="LaTeX"/></code>
+<img width="10"/>
+<code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="30" alt="pytest" title="pytest"/></code>
 <img width="10"/>
 <code><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git"/></code>
 <img width="10"/>

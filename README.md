@@ -69,7 +69,8 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [**LLM-core Agent-based Model**](https://github.com/allendd3941-cmd/LLM-core-Agent-based-model) | | Python · FastAPI · Ollama · GAMA |
+| [**LLM-Driven Agent-Based Traffic Simulator**](https://github.com/allendd3941-cmd/LLM-Driven-Agent-Based-Traffic-Simulator) | **Accepted to ACM SIGSPATIAL 2026 (Demo Track).** LLM agents choose how to travel on the real road network of Tainan (37 districts, ~42.5k road links) while thousands of vehicles head to a stadium game and leave afterwards. Only vehicles that hit congestion call the LLM, so cost follows decision events instead of agents × steps. Runs live on a web map | Python · UXsim · vLLM (Qwen2.5) · FastAPI · Leaflet |
+| [**UAV-Seg: Dual-Branch DINOv3 Segmentation**](https://github.com/allendd3941-cmd/dinov3-uav-segmentation) | **1st of 72 teams** on the public leaderboard (mIoU 0.8121) of the NCKU Electrical Engineering Machine Learning Kaggle competition. 16-class segmentation of UAV images, with dust and fog that appear only in the test set. A DINOv3 ViT-L reads the whole scene and a convolutional pyramid keeps pixel-level detail. Includes a paper and the record of every experiment and submission | Python · PyTorch · DINOv3 · timm |
 <!--
 To add a project, copy this row above the comment and edit it:
 | [**Project Name**](https://github.com/allendd3941-cmd/repo-name) | What it does, and the result if there is one | Tech · Tech |
